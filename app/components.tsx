@@ -1,4 +1,5 @@
 import { profile } from './portfolio-data';
+import { sitePath } from './site-path';
 
 const pages = [
   ['About', '/'],
@@ -12,12 +13,12 @@ const pages = [
 export function SiteHeader() {
   return (
     <header className="site-header">
-      <a className="brand" href="/" aria-label="Yii Ming Siang portfolio home">
+      <a className="brand" href={sitePath('/')} aria-label="Yii Ming Siang portfolio home">
         <span className="brand-mark">YM</span>
         <span><strong>{profile.name}</strong><small>{profile.title}</small></span>
       </a>
       <nav aria-label="Portfolio pages">
-        {pages.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+        {pages.map(([label, href]) => <a key={href} href={sitePath(href)}>{label}</a>)}
       </nav>
     </header>
   );

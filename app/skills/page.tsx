@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { detailMetadata, PageHero } from '../components';
 import { skillGroups } from '../portfolio-data';
+import { sitePath } from '../site-path';
 
 export const metadata: Metadata = detailMetadata(
   'Skills',
@@ -43,7 +44,7 @@ export default function SkillsPage() {
         <div><span>English</span><span>Chinese</span><span>Malay</span></div>
       </section>
 
-      <section className="next-page"><span>Start a conversation</span><a href="/contact">Contact <b>→</b></a></section>
+      <section className="next-page"><span>Start a conversation</span><a href={sitePath('/contact')}>Contact <b>→</b></a></section>
     </main>
   );
 }

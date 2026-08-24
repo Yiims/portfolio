@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { detailMetadata, PageHero } from '../components';
 import { profile } from '../portfolio-data';
+import { sitePath } from '../site-path';
 
 export const metadata: Metadata = detailMetadata(
   'Contact',
@@ -18,7 +19,7 @@ export default function ContactPage() {
       />
 
       <section className="content-section contact-layout">
-        <div className="contact-photo"><img src="/images/yii-ming-siang.jpg" alt="Portrait of Yii Ming Siang" /></div>
+        <div className="contact-photo"><img src={sitePath('/images/yii-ming-siang.jpg')} alt="Portrait of Yii Ming Siang" /></div>
         <div className="contact-details">
           <p className="eyebrow">Direct contact</p>
           <h2>Available through email, phone or LinkedIn.</h2>

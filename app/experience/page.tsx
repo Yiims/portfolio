@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { detailMetadata, PageHero } from '../components';
 import { experience } from '../portfolio-data';
+import { sitePath } from '../site-path';
 
 export const metadata: Metadata = detailMetadata(
   'Experience',
@@ -40,7 +41,7 @@ export default function ExperiencePage() {
       </section>
 
       <section className="content-section work-insight">
-        <div className="insight-photo"><img src="/images/pixalink-platform.webp" alt="Pixalink loyalty platform interface and business dashboard" /></div>
+        <div className="insight-photo"><img src={sitePath('/images/pixalink-platform.webp')} alt="Pixalink loyalty platform interface and business dashboard" /></div>
         <div>
           <p className="eyebrow">What the work taught me</p>
           <h2>Successful onboarding is an adoption problem, not only a setup task.</h2>
@@ -54,7 +55,7 @@ export default function ExperiencePage() {
         <div className="tool-cloud">{experience.tools.map((tool) => <span key={tool}>{tool}</span>)}</div>
       </section>
 
-      <section className="next-page"><span>See what I built</span><a href="/projects">Projects <b>→</b></a></section>
+      <section className="next-page"><span>See what I built</span><a href={sitePath('/projects')}>Projects <b>→</b></a></section>
     </main>
   );
 }

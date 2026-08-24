@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { detailMetadata, PageHero } from '../components';
 import { fyp } from '../portfolio-data';
+import { sitePath } from '../site-path';
 
 export const metadata: Metadata = detailMetadata(
   'Projects',
@@ -47,12 +48,12 @@ export default function ProjectsPage() {
           <p>I converted my Pixalink internship experience into a structured case study covering problem redefinition, onboarding alternatives, decision-making, qualitative outcomes and recommendations.</p>
         </div>
         <div className="document-links compact-documents">
-          <a href="/downloads/Yii-Ming-Siang-KYouth-Capstone-Report.docx" download><span>DOCX</span><strong>Capstone report</strong><small>15-page case study ↓</small></a>
-          <a href="/downloads/Yii-Ming-Siang-KYouth-Capstone-Presentation.pptx" download><span>PPTX</span><strong>Presentation</strong><small>7-slide talk track ↓</small></a>
+          <a href={sitePath('/downloads/Yii-Ming-Siang-KYouth-Capstone-Report.docx')} download><span>DOCX</span><strong>Capstone report</strong><small>15-page case study ↓</small></a>
+          <a href={sitePath('/downloads/Yii-Ming-Siang-KYouth-Capstone-Presentation.pptx')} download><span>PPTX</span><strong>Presentation</strong><small>7-slide talk track ↓</small></a>
         </div>
       </section>
 
-      <section className="next-page"><span>Explore my capabilities</span><a href="/skills">Skills <b>→</b></a></section>
+      <section className="next-page"><span>Explore my capabilities</span><a href={sitePath('/skills')}>Skills <b>→</b></a></section>
     </main>
   );
 }

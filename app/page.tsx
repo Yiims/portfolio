@@ -1,4 +1,5 @@
 import { profile } from './portfolio-data';
+import { sitePath } from './site-path';
 
 export default function AboutPage() {
   return (
@@ -9,12 +10,12 @@ export default function AboutPage() {
           <h1>Sales, onboarding<br />&amp; <span>technical problem-solving.</span></h1>
           <p className="hero-summary">{profile.introduction}</p>
           <div className="hero-actions">
-            <a className="button primary" href="/experience">View my experience</a>
-            <a className="button secondary" href="/contact">Contact me</a>
+            <a className="button primary" href={sitePath('/experience')}>View my experience</a>
+            <a className="button secondary" href={sitePath('/contact')}>Contact me</a>
           </div>
         </div>
         <figure className="personal-card">
-          <img src="/images/yii-ming-siang.jpg" alt="Yii Ming Siang standing on a city street" />
+          <img src={sitePath('/images/yii-ming-siang.jpg')} alt="Yii Ming Siang standing on a city street" />
           <figcaption>
             <span>Current focus</span>
             <strong>Customer-facing technology roles</strong>
@@ -61,7 +62,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="next-page"><span>Continue exploring</span><a href="/education">Education <b>→</b></a></section>
+      <section className="next-page"><span>Continue exploring</span><a href={sitePath('/education')}>Education <b>→</b></a></section>
     </main>
   );
 }

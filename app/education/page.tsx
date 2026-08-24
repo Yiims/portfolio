@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { detailMetadata, PageHero } from '../components';
 import { education } from '../portfolio-data';
+import { sitePath } from '../site-path';
 
 export const metadata: Metadata = detailMetadata(
   'Education',
@@ -40,7 +41,7 @@ export default function EducationPage() {
         <p>The Laravel loyalty-system project helped me understand points, rewards, referrals and campaign logic. That relevant foundation created the opportunity to join Pixalink and work with a production loyalty platform.</p>
       </section>
 
-      <section className="next-page"><span>Next chapter</span><a href="/experience">Experience <b>→</b></a></section>
+      <section className="next-page"><span>Next chapter</span><a href={sitePath('/experience')}>Experience <b>→</b></a></section>
     </main>
   );
 }
